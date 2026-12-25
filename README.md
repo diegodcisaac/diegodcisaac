@@ -1,3 +1,5 @@
+![diegodcisaac](assets/banner.png)
+
 ### Diego Isaac
 
 Estrategista de comunicação. Publico aqui as ferramentas que uso no trabalho, em formato de skills para agentes de IA. Uma skill é uma pasta de instruções que o agente lê quando o assunto pede, e que ensina a ele um método de trabalho.
