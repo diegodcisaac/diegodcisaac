@@ -2,24 +2,28 @@
 
 ### Diego Isaac
 
-Estrategista de marcas. Posicionamento, narrativa, cultura. Publico aqui as ferramentas que uso no trabalho, em formato de skills para agentes de IA. Uma skill é uma pasta de instruções que o agente lê quando o assunto pede, e que ensina a ele um método de trabalho.
+**Skills para pensar marca e marketing junto com a IA.**
 
-Marca é o que sobra quando a campanha acaba. Estas skills existem para o trabalho que vem antes da campanha.
+Use a IA como parceira para organizar uma ideia, entender um problema, ler uma pesquisa ou melhorar um texto.
 
-**O que tem aqui**
+Sou estrategista de marcas e resolvi explorar o mundo da IA. O que vou testando vira skill e fica aqui, aberto para quem quiser usar. Uma skill é uma pasta de instruções que a IA lê para trabalhar com você. Não precisa programar.
 
-- [estrategia-skills](https://github.com/diegodcisaac/estrategia-skills): do briefing torto ao insight que só a marca assina, com a evidência à vista em cada etapa.
-- [tension-mining](https://github.com/diegodcisaac/tension-mining): encontra as tensões que a pesquisa sustenta e mede o peso de cada uma.
-- [trend-spotting](https://github.com/diegodcisaac/trend-spotting): lê o que a categoria repete e o que mudou na vida do público.
-- [curious-brain](https://github.com/diegodcisaac/curious-brain): conversa sobre a ideia, uma pergunta por vez, até vocês dois estarem falando da mesma coisa.
-- [contrate-um-consultor](https://github.com/diegodcisaac/contrate-um-consultor): você conta a decisão que precisa tomar e recebe uma apresentação feita para a decisão acontecer, com fonte em cada número.
-- [strategy-scrapbook-skills](https://github.com/diegodcisaac/strategy-scrapbook-skills): cinco skills de estratégia de marca destiladas de um livro de planejamento, para agentes que trabalham como estrategistas, não como resumidores.
-- [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand): audita o texto da marca e reescreve só o que soa genérico, sem inventar prova.
+**O que você quer fazer?**
 
-Instale qualquer uma com `npx skills add diegodcisaac/<nome-do-repo>`.
+| Quero | Skill |
+| --- | --- |
+| Tirar a cara de IA de um texto | [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand#em-português) |
+| Conversar sobre uma ideia que ainda está solta | [curious-brain](https://github.com/diegodcisaac/curious-brain) |
+| Entender o problema por trás de um briefing e chegar à estratégia | [estrategia-skills](https://github.com/diegodcisaac/estrategia-skills) |
+| Descobrir o que uma pesquisa diz sobre as pessoas | [tension-mining](https://github.com/diegodcisaac/tension-mining) |
+| Ver o que está mudando na cultura e na minha categoria | [trend-spotting](https://github.com/diegodcisaac/trend-spotting) |
+| Montar uma apresentação para uma decisão | [contrate-um-consultor](https://github.com/diegodcisaac/contrate-um-consultor) |
+| Escrever um briefing ou avaliar uma ideia criativa | [strategy-scrapbook-skills](https://github.com/diegodcisaac/strategy-scrapbook-skills) |
 
-Mais sobre mim em [diegoisaac.com.br](https://diegoisaac.com.br).
+Não sabe por onde começar? Abra a [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand#em-português) e cole um texto seu.
+
+Mais em [diegoisaac.com.br](https://diegoisaac.com.br).
 
 ---
 
-*Brand strategist. Positioning, narrative, culture. I publish the tools I use at work as skills for AI agents. Most are in Portuguese, with an English README in each repository. strategy-scrapbook-skills and unslop-your-brand work in English too.*
+*Skills for thinking through brand and marketing with AI. I'm a brand strategist exploring what AI can do. Most skills are in Portuguese; unslop-your-brand and strategy-scrapbook-skills work in English too.*
