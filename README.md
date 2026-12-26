@@ -25,6 +25,7 @@ Quando a ideia veio de outra pessoa, o crédito está na página da skill. Tudo 
 | Tirar a cara de IA de um texto | [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand#em-português) |
 | Conversar sobre uma ideia que ainda está solta | [curious-brain](https://github.com/diegodcisaac/curious-brain) |
 | Entender o problema por trás de um briefing e chegar à estratégia | [estrategia-skills](https://github.com/diegodcisaac/estrategia-skills) |
+| Fazer uma pesquisa e ver de onde veio cada afirmação | [argos](https://github.com/diegodcisaac/argos) |
 | Descobrir o que uma pesquisa diz sobre as pessoas | [tension-mining](https://github.com/diegodcisaac/tension-mining) |
 | Ver o que está mudando na cultura e na minha categoria | [trend-spotting](https://github.com/diegodcisaac/trend-spotting) |
 | Montar uma apresentação para uma decisão | [contrate-um-consultor](https://github.com/diegodcisaac/contrate-um-consultor) |
