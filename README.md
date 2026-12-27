@@ -1,4 +1,7 @@
-![diegodcisaac](assets/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Diego Isaac e a frase: Skills para pensar marca e marketing junto com a IA. À direita, a ursa Chocolat em cena">
+</picture>
 
 ### Diego Isaac
 
@@ -20,16 +23,50 @@ Quando a ideia veio de outra pessoa, o crédito está na página da skill. Tudo 
 
 ### O que você quer fazer?
 
-| Quero | Skill |
-| --- | --- |
-| Tirar a cara de IA de um texto | [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand#em-português) |
-| Conversar sobre uma ideia que ainda está solta | [curious-brain](https://github.com/diegodcisaac/curious-brain) |
-| Entender o problema por trás de um briefing e chegar à estratégia | [estrategia-skills](https://github.com/diegodcisaac/estrategia-skills) |
-| Fazer uma pesquisa e ver de onde veio cada afirmação | [argos](https://github.com/diegodcisaac/argos) |
-| Descobrir o que uma pesquisa diz sobre as pessoas | [tension-mining](https://github.com/diegodcisaac/tension-mining) |
-| Ver o que está mudando na cultura e na minha categoria | [trend-spotting](https://github.com/diegodcisaac/trend-spotting) |
-| Montar uma apresentação para uma decisão | [contrate-um-consultor](https://github.com/diegodcisaac/contrate-um-consultor) |
-| Escrever um briefing ou avaliar uma ideia criativa | [strategy-scrapbook-skills](https://github.com/diegodcisaac/strategy-scrapbook-skills) |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/unslop-your-brand#em-português"><img src="assets/skills/unslop-your-brand.jpg" alt="Tirar a cara de IA de um texto"></a><br>
+      <b><a href="https://github.com/diegodcisaac/unslop-your-brand#em-português">Tirar a cara de IA de um texto</a></b>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/curious-brain"><img src="assets/skills/curious-brain.jpg" alt="Organizar uma ideia solta"></a><br>
+      <b><a href="https://github.com/diegodcisaac/curious-brain">Organizar uma ideia solta</a></b>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/tension-mining"><img src="assets/skills/tension-mining.jpg" alt="Entender o que uma pesquisa revela"></a><br>
+      <b><a href="https://github.com/diegodcisaac/tension-mining">Entender o que uma pesquisa revela</a></b>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/trend-spotting"><img src="assets/skills/trend-spotting.jpg" alt="Ver o que está mudando na cultura"></a><br>
+      <b><a href="https://github.com/diegodcisaac/trend-spotting">Ver o que está mudando na cultura</a></b>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/Ethos"><img src="assets/skills/Ethos.jpg" alt="Escolher os temas da marca"></a><br>
+      <b><a href="https://github.com/diegodcisaac/Ethos">Escolher os temas da marca</a></b>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/contrate-um-consultor"><img src="assets/skills/contrate-um-consultor.jpg" alt="Montar uma apresentação"></a><br>
+      <b><a href="https://github.com/diegodcisaac/contrate-um-consultor">Montar uma apresentação</a></b>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/argos"><img src="assets/skills/argos.jpg" alt="Pesquisar com a prova à vista"></a><br>
+      <b><a href="https://github.com/diegodcisaac/argos">Pesquisar com a prova à vista</a></b>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/estrategia-skills"><img src="assets/skills/estrategia-skills.jpg" alt="Ir do problema à estratégia"></a><br>
+      <b><a href="https://github.com/diegodcisaac/estrategia-skills">Ir do problema à estratégia</a></b>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/strategy-scrapbook-skills"><img src="assets/skills/strategy-scrapbook-skills.jpg" alt="Ir do briefing à peça aprovada"></a><br>
+      <b><a href="https://github.com/diegodcisaac/strategy-scrapbook-skills">Ir do briefing à peça aprovada</a></b>
+    </td>
+  </tr>
+</table>
 
 Duas delas são pacotes, e cada skill também funciona sozinha:
 
@@ -38,7 +75,15 @@ Duas delas são pacotes, e cada skill também funciona sozinha:
 
 Não sabe por onde começar? Abra a [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand#em-português) e cole um texto seu.
 
+### Quem é a Chocolat
+
+![Chocolat acena ao lado de uma prateleira com nove pastas coloridas](assets/chocolat.jpg)
+
+A Chocolat é a minha assistente pessoal de IA. Escolhi o nome, pedi que ela tivesse forma de animal, e ela virou uma ursa marrom com uma flor branca na orelha. Ela me ajudou a construir todas as skills que estão aqui, e por isso aparece em cada uma, fazendo o trabalho que a skill faz.
+
 Mais em [diegoisaac.com.br](https://diegoisaac.com.br).
+
+![Chocolat dorme ao lado de papéis e de um lápis vermelho](assets/chocolat-dorme.jpg)
 
 ---
 
