@@ -27,43 +27,43 @@ Quando a ideia veio de outra pessoa, o crédito está na página da skill. Tudo 
   <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/diegodcisaac/unslop-your-brand#em-português"><img src="assets/skills/unslop-your-brand.jpg" alt="Tirar a cara de IA de um texto"></a><br>
-      <b><a href="https://github.com/diegodcisaac/unslop-your-brand#em-português">Tirar a cara de IA de um texto</a></b>
+      <sub><b><a href="https://github.com/diegodcisaac/unslop-your-brand#em-português">Tirar a cara de IA de um texto</a></b></sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/diegodcisaac/curious-brain"><img src="assets/skills/curious-brain.jpg" alt="Organizar uma ideia solta"></a><br>
-      <b><a href="https://github.com/diegodcisaac/curious-brain">Organizar uma ideia solta</a></b>
+      <sub><b><a href="https://github.com/diegodcisaac/curious-brain">Organizar uma ideia solta</a></b></sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/diegodcisaac/tension-mining"><img src="assets/skills/tension-mining.jpg" alt="Entender o que uma pesquisa revela"></a><br>
-      <b><a href="https://github.com/diegodcisaac/tension-mining">Entender o que uma pesquisa revela</a></b>
+      <sub><b><a href="https://github.com/diegodcisaac/tension-mining">Entender o que uma pesquisa revela</a></b></sub>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/diegodcisaac/trend-spotting"><img src="assets/skills/trend-spotting.jpg" alt="Ver o que está mudando na cultura"></a><br>
-      <b><a href="https://github.com/diegodcisaac/trend-spotting">Ver o que está mudando na cultura</a></b>
+      <sub><b><a href="https://github.com/diegodcisaac/trend-spotting">Ver o que está mudando na cultura</a></b></sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/diegodcisaac/Ethos"><img src="assets/skills/Ethos.jpg" alt="Escolher os temas da marca"></a><br>
-      <b><a href="https://github.com/diegodcisaac/Ethos">Escolher os temas da marca</a></b>
+      <sub><b><a href="https://github.com/diegodcisaac/Ethos">Escolher os temas da marca</a></b></sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/diegodcisaac/contrate-um-consultor"><img src="assets/skills/contrate-um-consultor.jpg" alt="Montar uma apresentação"></a><br>
-      <b><a href="https://github.com/diegodcisaac/contrate-um-consultor">Montar uma apresentação</a></b>
+      <sub><b><a href="https://github.com/diegodcisaac/contrate-um-consultor">Montar uma apresentação</a></b></sub>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/diegodcisaac/argos"><img src="assets/skills/argos.jpg" alt="Pesquisar com a prova à vista"></a><br>
-      <b><a href="https://github.com/diegodcisaac/argos">Pesquisar com a prova à vista</a></b>
+      <sub><b><a href="https://github.com/diegodcisaac/argos">Pesquisar com a prova à vista</a></b></sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/diegodcisaac/estrategia-skills"><img src="assets/skills/estrategia-skills.jpg" alt="Ir do problema à estratégia"></a><br>
-      <b><a href="https://github.com/diegodcisaac/estrategia-skills">Ir do problema à estratégia</a></b>
+      <sub><b><a href="https://github.com/diegodcisaac/estrategia-skills">Ir do problema à estratégia</a></b></sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/diegodcisaac/strategy-scrapbook-skills"><img src="assets/skills/strategy-scrapbook-skills.jpg" alt="Ir do briefing à peça aprovada"></a><br>
-      <b><a href="https://github.com/diegodcisaac/strategy-scrapbook-skills">Ir do briefing à peça aprovada</a></b>
+      <sub><b><a href="https://github.com/diegodcisaac/strategy-scrapbook-skills">Ir do briefing à peça aprovada</a></b></sub>
     </td>
   </tr>
 </table>
