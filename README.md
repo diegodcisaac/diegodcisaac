@@ -68,7 +68,13 @@ Quando a ideia veio de outra pessoa, o crédito está na página da skill. Tudo 
   </tr>
 </table>
 
-Duas delas são pacotes, e cada skill também funciona sozinha:
+Três são novas:
+
+- **[Básanos](https://github.com/diegodcisaac/basanos):** saber se uma estatística se sustenta antes de usar.
+- **[Sýmbolon](https://github.com/diegodcisaac/symbolon):** comparar o que a marca diz ser com o que ela publica.
+- **[Vocabulário da Marca](https://github.com/diegodcisaac/vocabulario-da-marca):** combinar uma palavra só para cada coisa que a marca vende.
+
+Duas da grade são pacotes, e cada skill também funciona sozinha:
 
 - **estrategia-skills:** [problem-framing](https://github.com/diegodcisaac/estrategia-skills/blob/main/skills/problem-framing/SKILL.md) (entender o problema), [trend-spotting](https://github.com/diegodcisaac/trend-spotting) (ver o que está mudando), [tension-mining](https://github.com/diegodcisaac/tension-mining) (ler o que as pessoas dizem) e [four-points](https://github.com/diegodcisaac/estrategia-skills/blob/main/skills/four-points/SKILL.md) (decidir o que a marca mostra).
 - **strategy-scrapbook-skills:** [problema](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-defining-the-problem/SKILL.md), [insight](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-finding-insight/SKILL.md), [briefing](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-writing-the-brief/SKILL.md), [avaliação de ideias](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-evaluating-creative/SKILL.md), [ferramentas para destravar](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-templates/SKILL.md) e [por onde começar](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-scrapbook/SKILL.md).
