@@ -66,6 +66,20 @@ Quando a ideia veio de outra pessoa, o crédito está na página da skill. Tudo 
       <sub><b><a href="https://github.com/diegodcisaac/strategy-scrapbook-skills">Ir do briefing à peça aprovada</a></b></sub>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/vocabulario-da-marca"><img src="assets/skills/vocabulario-da-marca.jpg" alt="Dar um nome só a cada coisa da marca"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/vocabulario-da-marca">Dar um nome só a cada coisa da marca</a></b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/symbolon"><img src="assets/skills/symbolon.jpg" alt="Ver se a marca publica o que diz ser"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/symbolon">Ver se a marca publica o que diz ser</a></b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/basanos"><img src="assets/skills/basanos.jpg" alt="Conferir um número antes de usar"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/basanos">Conferir um número antes de usar</a></b></sub>
+    </td>
+  </tr>
 </table>
 
 Três são novas:
