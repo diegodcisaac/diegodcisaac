@@ -1,11 +1,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
-  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Diego Isaac e a frase: Skills para pensar marca e marketing junto com a IA. À direita, a ursa Chocolat em cena">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Diego Isaac e a frase: Skills de IA para estratégia, marca e comunicação. À direita, a ursa Chocolat em cena">
 </picture>
 
 ### Diego Isaac
 
 **Skills de IA para estratégia, marca e comunicação.**
+
+[English version](README.en.md)
 
 Sou estrategista de marcas. Desenvolvo skills que aplicam métodos de estratégia ao trabalho com inteligência artificial: diagnosticar um problema, analisar uma pesquisa, verificar um dado, avaliar uma campanha ou revisar um texto.
 
@@ -26,8 +28,8 @@ Quando a ideia tem outro autor, a página da skill registra o crédito. Todo o m
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/diegodcisaac/unslop-your-brand#em-português"><img src="assets/skills/unslop-your-brand.jpg" alt="Eliminar marcas de IA de um texto"></a><br>
-      <sub><b><a href="https://github.com/diegodcisaac/unslop-your-brand#em-português">Eliminar marcas de IA de um texto</a></b></sub>
+      <a href="https://github.com/diegodcisaac/unslop-your-brand"><img src="assets/skills/unslop-your-brand.jpg" alt="Eliminar marcas de IA de um texto"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/unslop-your-brand">Eliminar marcas de IA de um texto</a></b></sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/diegodcisaac/curious-brain"><img src="assets/skills/curious-brain.jpg" alt="Esclarecer uma ideia"></a><br>
@@ -105,7 +107,7 @@ Dois repositórios são pacotes, e cada skill também funciona de forma independ
 - **estrategia-skills:** [problem-framing](https://github.com/diegodcisaac/estrategia-skills/blob/main/skills/problem-framing/SKILL.md) (definição do problema), [trend-spotting](https://github.com/diegodcisaac/trend-spotting) (tendências e mudanças culturais), [tension-mining](https://github.com/diegodcisaac/tension-mining) (tensões do público) e [four-points](https://github.com/diegodcisaac/estrategia-skills/blob/main/skills/four-points/SKILL.md) (estratégia da marca).
 - **strategy-scrapbook-skills:** [problema](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-defining-the-problem/SKILL.md), [insight](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-finding-insight/SKILL.md), [briefing](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-writing-the-brief/SKILL.md), [avaliação de ideias](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-evaluating-creative/SKILL.md), [ferramentas de apoio](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-templates/SKILL.md) e [percurso entre as etapas](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-scrapbook/SKILL.md).
 
-Para um primeiro teste, abra a [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand#em-português) e envie um texto seu.
+Para um primeiro teste, abra a [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand) e envie um texto seu.
 
 ### A Chocolat
 
@@ -116,7 +118,3 @@ A Chocolat é a minha assistente pessoal de IA. Escolhi o nome e pedi que ela ti
 Mais em [diegoisaac.com.br](https://diegoisaac.com.br).
 
 ![Chocolat dorme ao lado de papéis e de um lápis vermelho](assets/chocolat-dorme.jpg)
-
----
-
-*Skills for thinking through brand and marketing with AI. I'm a brand strategist exploring what AI can do. I adapt, translate and build skills for brand, social, content and communications strategists. Most are written in Portuguese; unslop-your-brand is also in English.*
