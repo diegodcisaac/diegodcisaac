@@ -80,10 +80,22 @@ Quando a ideia veio de outra pessoa, o crédito está na página da skill. Tudo 
       <sub><b><a href="https://github.com/diegodcisaac/basanos">Conferir um número antes de usar</a></b></sub>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/kanon"><img src="assets/skills/kanon.jpg" alt="Juntar as regras da marca, com a fonte"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/kanon">Juntar as regras da marca, com a fonte</a></b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/antes-de-publicar"><img src="assets/skills/antes-de-publicar.jpg" alt="Revisar a campanha antes de sair"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/antes-de-publicar">Revisar a campanha antes de sair</a></b></sub>
+    </td>
+  </tr>
 </table>
 
-Três são novas:
+Cinco são novas:
 
+- **[Antes de publicar](https://github.com/diegodcisaac/antes-de-publicar):** saber o que trava na campanha e receber o texto que entra no lugar.
+- **[Kanon](https://github.com/diegodcisaac/kanon):** juntar o que a marca já decidiu em um arquivo que a IA lê, cada regra com a fonte.
 - **[Básanos](https://github.com/diegodcisaac/basanos):** saber se uma estatística se sustenta antes de usar.
 - **[Sýmbolon](https://github.com/diegodcisaac/symbolon):** comparar o que a marca diz ser com o que ela publica.
 - **[Vocabulário da Marca](https://github.com/diegodcisaac/vocabulario-da-marca):** combinar uma palavra só para cada coisa que a marca vende.
