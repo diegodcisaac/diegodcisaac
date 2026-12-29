@@ -5,113 +5,113 @@
 
 ### Diego Isaac
 
-**Skills para pensar marca e marketing junto com a IA.**
+**Skills de IA para estratégia, marca e comunicação.**
 
-Use a IA como parceira para organizar uma ideia, entender um problema, ler uma pesquisa ou melhorar um texto.
+Sou estrategista de marcas. Desenvolvo skills que aplicam métodos de estratégia ao trabalho com inteligência artificial: diagnosticar um problema, analisar uma pesquisa, verificar um dado, avaliar uma campanha ou revisar um texto.
 
-Sou estrategista de marcas e resolvi explorar o mundo da IA. Uma skill é uma pasta de instruções que a IA lê para trabalhar com você. Não precisa programar.
+Uma skill é um pacote de instruções que orienta um agente de IA na execução de um método. O uso dispensa programação.
 
-### O que eu faço aqui
+### O trabalho
 
-Adapto, traduzo e crio do zero skills para estrategistas de marca, social, conteúdo e comunicação em geral.
+Desenvolvo skills para estrategistas de marca e profissionais de social, conteúdo e comunicação, por três caminhos:
 
-- **Adapto:** pego uma skill ou um método que já funciona em outra área e levo para o dia a dia de quem trabalha com marca.
-- **Traduzo:** trago para o português, com palavras comuns e exemplos daqui.
-- **Crio do zero:** quando falta uma skill para um trabalho que a gente faz sempre.
+- **Adaptação:** aplico ao trabalho com marcas um método ou uma skill já consolidada em outra área.
+- **Tradução:** adapto o material para o português do Brasil, com exemplos locais.
+- **Criação:** desenvolvo uma skill própria quando não encontro uma para uma tarefa recorrente da área.
 
-Quando a ideia veio de outra pessoa, o crédito está na página da skill. Tudo fica aberto para quem quiser usar.
+Quando a ideia tem outro autor, a página da skill registra o crédito. Todo o material é aberto.
 
-### O que você quer fazer?
+### Skills por objetivo
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/diegodcisaac/unslop-your-brand#em-português"><img src="assets/skills/unslop-your-brand.jpg" alt="Tirar a cara de IA de um texto"></a><br>
-      <sub><b><a href="https://github.com/diegodcisaac/unslop-your-brand#em-português">Tirar a cara de IA de um texto</a></b></sub>
+      <a href="https://github.com/diegodcisaac/unslop-your-brand#em-português"><img src="assets/skills/unslop-your-brand.jpg" alt="Eliminar marcas de IA de um texto"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/unslop-your-brand#em-português">Eliminar marcas de IA de um texto</a></b></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/diegodcisaac/curious-brain"><img src="assets/skills/curious-brain.jpg" alt="Organizar uma ideia solta"></a><br>
-      <sub><b><a href="https://github.com/diegodcisaac/curious-brain">Organizar uma ideia solta</a></b></sub>
+      <a href="https://github.com/diegodcisaac/curious-brain"><img src="assets/skills/curious-brain.jpg" alt="Esclarecer uma ideia"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/curious-brain">Esclarecer uma ideia</a></b></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/diegodcisaac/tension-mining"><img src="assets/skills/tension-mining.jpg" alt="Entender o que uma pesquisa revela"></a><br>
-      <sub><b><a href="https://github.com/diegodcisaac/tension-mining">Entender o que uma pesquisa revela</a></b></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/diegodcisaac/trend-spotting"><img src="assets/skills/trend-spotting.jpg" alt="Ver o que está mudando na cultura"></a><br>
-      <sub><b><a href="https://github.com/diegodcisaac/trend-spotting">Ver o que está mudando na cultura</a></b></sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/diegodcisaac/Ethos"><img src="assets/skills/Ethos.jpg" alt="Escolher os temas da marca"></a><br>
-      <sub><b><a href="https://github.com/diegodcisaac/Ethos">Escolher os temas da marca</a></b></sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/diegodcisaac/contrate-um-consultor"><img src="assets/skills/contrate-um-consultor.jpg" alt="Montar uma apresentação"></a><br>
-      <sub><b><a href="https://github.com/diegodcisaac/contrate-um-consultor">Montar uma apresentação</a></b></sub>
+      <a href="https://github.com/diegodcisaac/tension-mining"><img src="assets/skills/tension-mining.jpg" alt="Identificar tensões em uma pesquisa"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/tension-mining">Identificar tensões em uma pesquisa</a></b></sub>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/diegodcisaac/argos"><img src="assets/skills/argos.jpg" alt="Pesquisar com a prova à vista"></a><br>
-      <sub><b><a href="https://github.com/diegodcisaac/argos">Pesquisar com a prova à vista</a></b></sub>
+      <a href="https://github.com/diegodcisaac/trend-spotting"><img src="assets/skills/trend-spotting.jpg" alt="Avaliar tendências e mudanças culturais"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/trend-spotting">Avaliar tendências e mudanças culturais</a></b></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/diegodcisaac/estrategia-skills"><img src="assets/skills/estrategia-skills.jpg" alt="Ir do problema à estratégia"></a><br>
-      <sub><b><a href="https://github.com/diegodcisaac/estrategia-skills">Ir do problema à estratégia</a></b></sub>
+      <a href="https://github.com/diegodcisaac/Ethos"><img src="assets/skills/Ethos.jpg" alt="Definir os territórios da marca"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/Ethos">Definir os territórios da marca</a></b></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/diegodcisaac/strategy-scrapbook-skills"><img src="assets/skills/strategy-scrapbook-skills.jpg" alt="Ir do briefing à peça aprovada"></a><br>
-      <sub><b><a href="https://github.com/diegodcisaac/strategy-scrapbook-skills">Ir do briefing à peça aprovada</a></b></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/diegodcisaac/vocabulario-da-marca"><img src="assets/skills/vocabulario-da-marca.jpg" alt="Dar um nome só a cada coisa da marca"></a><br>
-      <sub><b><a href="https://github.com/diegodcisaac/vocabulario-da-marca">Dar um nome só a cada coisa da marca</a></b></sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/diegodcisaac/symbolon"><img src="assets/skills/symbolon.jpg" alt="Ver se a marca publica o que diz ser"></a><br>
-      <sub><b><a href="https://github.com/diegodcisaac/symbolon">Ver se a marca publica o que diz ser</a></b></sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/diegodcisaac/basanos"><img src="assets/skills/basanos.jpg" alt="Conferir um número antes de usar"></a><br>
-      <sub><b><a href="https://github.com/diegodcisaac/basanos">Conferir um número antes de usar</a></b></sub>
+      <a href="https://github.com/diegodcisaac/contrate-um-consultor"><img src="assets/skills/contrate-um-consultor.jpg" alt="Montar uma apresentação executiva"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/contrate-um-consultor">Montar uma apresentação executiva</a></b></sub>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/diegodcisaac/kanon"><img src="assets/skills/kanon.jpg" alt="Juntar as regras da marca, com a fonte"></a><br>
-      <sub><b><a href="https://github.com/diegodcisaac/kanon">Juntar as regras da marca, com a fonte</a></b></sub>
+      <a href="https://github.com/diegodcisaac/argos"><img src="assets/skills/argos.jpg" alt="Pesquisar com fontes rastreáveis"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/argos">Pesquisar com fontes rastreáveis</a></b></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/diegodcisaac/antes-de-publicar"><img src="assets/skills/antes-de-publicar.jpg" alt="Revisar a campanha antes de sair"></a><br>
-      <sub><b><a href="https://github.com/diegodcisaac/antes-de-publicar">Revisar a campanha antes de sair</a></b></sub>
+      <a href="https://github.com/diegodcisaac/estrategia-skills"><img src="assets/skills/estrategia-skills.jpg" alt="Construir a estratégia da marca"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/estrategia-skills">Construir a estratégia da marca</a></b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/strategy-scrapbook-skills"><img src="assets/skills/strategy-scrapbook-skills.jpg" alt="Conduzir do pedido à peça aprovada"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/strategy-scrapbook-skills">Conduzir do pedido à peça aprovada</a></b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/vocabulario-da-marca"><img src="assets/skills/vocabulario-da-marca.jpg" alt="Padronizar a terminologia da marca"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/vocabulario-da-marca">Padronizar a terminologia da marca</a></b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/symbolon"><img src="assets/skills/symbolon.jpg" alt="Comparar posicionamento e publicações"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/symbolon">Comparar posicionamento e publicações</a></b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/basanos"><img src="assets/skills/basanos.jpg" alt="Verificar uma estatística"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/basanos">Verificar uma estatística</a></b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/kanon"><img src="assets/skills/kanon.jpg" alt="Consolidar as regras da marca"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/kanon">Consolidar as regras da marca</a></b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/antes-de-publicar"><img src="assets/skills/antes-de-publicar.jpg" alt="Revisar uma campanha antes de publicar"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/antes-de-publicar">Revisar uma campanha antes de publicar</a></b></sub>
     </td>
   </tr>
 </table>
 
-Cinco são novas:
+As cinco mais recentes:
 
-- **[Antes de publicar](https://github.com/diegodcisaac/antes-de-publicar):** saber o que trava na campanha e receber o texto que entra no lugar.
-- **[Kanon](https://github.com/diegodcisaac/kanon):** juntar o que a marca já decidiu em um arquivo que a IA lê, cada regra com a fonte.
-- **[Básanos](https://github.com/diegodcisaac/basanos):** saber se uma estatística se sustenta antes de usar.
-- **[Sýmbolon](https://github.com/diegodcisaac/symbolon):** comparar o que a marca diz ser com o que ela publica.
-- **[Vocabulário da Marca](https://github.com/diegodcisaac/vocabulario-da-marca):** combinar uma palavra só para cada coisa que a marca vende.
+- **[Antes de publicar](https://github.com/diegodcisaac/antes-de-publicar):** identifica o que impede a publicação de uma campanha e entrega o texto corrigido.
+- **[Kanon](https://github.com/diegodcisaac/kanon):** consolida as decisões da marca em um arquivo que a IA lê, com a fonte de cada regra.
+- **[Básanos](https://github.com/diegodcisaac/basanos):** avalia se uma estatística se sustenta antes do uso.
+- **[Sýmbolon](https://github.com/diegodcisaac/symbolon):** compara o posicionamento da marca com o que ela publica.
+- **[Vocabulário da Marca](https://github.com/diegodcisaac/vocabulario-da-marca):** define um nome único para cada produto ou serviço da marca.
 
-Duas da grade são pacotes, e cada skill também funciona sozinha:
+Dois repositórios são pacotes, e cada skill também funciona de forma independente:
 
-- **estrategia-skills:** [problem-framing](https://github.com/diegodcisaac/estrategia-skills/blob/main/skills/problem-framing/SKILL.md) (entender o problema), [trend-spotting](https://github.com/diegodcisaac/trend-spotting) (ver o que está mudando), [tension-mining](https://github.com/diegodcisaac/tension-mining) (ler o que as pessoas dizem) e [four-points](https://github.com/diegodcisaac/estrategia-skills/blob/main/skills/four-points/SKILL.md) (decidir o que a marca mostra).
-- **strategy-scrapbook-skills:** [problema](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-defining-the-problem/SKILL.md), [insight](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-finding-insight/SKILL.md), [briefing](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-writing-the-brief/SKILL.md), [avaliação de ideias](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-evaluating-creative/SKILL.md), [ferramentas para destravar](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-templates/SKILL.md) e [por onde começar](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-scrapbook/SKILL.md).
+- **estrategia-skills:** [problem-framing](https://github.com/diegodcisaac/estrategia-skills/blob/main/skills/problem-framing/SKILL.md) (definição do problema), [trend-spotting](https://github.com/diegodcisaac/trend-spotting) (tendências e mudanças culturais), [tension-mining](https://github.com/diegodcisaac/tension-mining) (tensões do público) e [four-points](https://github.com/diegodcisaac/estrategia-skills/blob/main/skills/four-points/SKILL.md) (estratégia da marca).
+- **strategy-scrapbook-skills:** [problema](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-defining-the-problem/SKILL.md), [insight](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-finding-insight/SKILL.md), [briefing](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-writing-the-brief/SKILL.md), [avaliação de ideias](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-evaluating-creative/SKILL.md), [ferramentas de apoio](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-templates/SKILL.md) e [percurso entre as etapas](https://github.com/diegodcisaac/strategy-scrapbook-skills/blob/main/skills/strategy-scrapbook/SKILL.md).
 
-Não sabe por onde começar? Abra a [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand#em-português) e cole um texto seu.
+Para um primeiro teste, abra a [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand#em-português) e envie um texto seu.
 
-### Quem é a Chocolat
+### A Chocolat
 
 ![Chocolat acena ao lado de uma prateleira com nove pastas coloridas](assets/chocolat.jpg)
 
-A Chocolat é a minha assistente pessoal de IA. Escolhi o nome, pedi que ela tivesse forma de animal, e ela virou uma ursa marrom com uma flor branca na orelha. Ela me ajudou a construir todas as skills que estão aqui, e por isso aparece em cada uma, fazendo o trabalho que a skill faz.
+A Chocolat é a minha assistente pessoal de IA. Escolhi o nome e pedi que ela tivesse forma de animal. O resultado foi uma ursa marrom com uma flor branca na orelha. Ela colaborou em todas as skills publicadas aqui e aparece na página de cada uma. Na maioria, uma cena representa a função da skill.
 
 Mais em [diegoisaac.com.br](https://diegoisaac.com.br).
 
