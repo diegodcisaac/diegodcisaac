@@ -9,11 +9,11 @@
 
 [English version](README.en.md)
 
-Sou estrategista de marcas. Desenvolvo skills que aplicam métodos de estratégia ao trabalho com inteligência artificial: diagnosticar um problema, analisar uma pesquisa, verificar um dado, avaliar uma campanha ou revisar um texto.
+Sou estrategista de marcas e uso a IA para pensar junto. As skills que desenvolvo levam métodos de estratégia para essa conversa: diagnosticar um problema, analisar uma pesquisa, verificar um dado, avaliar uma campanha ou revisar um texto. A IA pergunta, organiza e sugere. A decisão é de quem conhece a marca.
 
 Uma skill é um pacote de instruções que orienta um agente de IA na execução de um método. O uso dispensa programação.
 
-### O trabalho
+### Como desenvolvo as skills
 
 Desenvolvo skills para estrategistas de marca e profissionais de social, conteúdo e comunicação, por três caminhos:
 
@@ -21,7 +21,7 @@ Desenvolvo skills para estrategistas de marca e profissionais de social, conteú
 - **Tradução:** adapto o material para o português do Brasil, com exemplos locais.
 - **Criação:** desenvolvo uma skill própria quando não encontro uma para uma tarefa recorrente da área.
 
-Quando a ideia tem outro autor, a página da skill registra o crédito. Todo o material é aberto.
+Quando a ideia tem outro autor, o crédito acompanha a skill. Todo o material é aberto.
 
 ### Skills por objetivo
 
@@ -109,11 +109,17 @@ Dois repositórios são pacotes, e cada skill também funciona de forma independ
 
 Para um primeiro teste, abra a [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand) e envie um texto seu.
 
-### A Chocolat
+### A ursa que trabalha comigo
 
-![Chocolat acena ao lado de uma prateleira com nove pastas coloridas](assets/chocolat.jpg)
+[![De noite, uma ursa marrom com uma flor branca na orelha se apoia na janela aberta e inclina a cabeça, à espera de uma resposta](assets/chocolat-janela.jpg)](https://diegoisaac.com.br/chocolat.html)
 
-A Chocolat é a minha assistente pessoal de IA. Escolhi o nome e pedi que ela tivesse forma de animal. O resultado foi uma ursa marrom com uma flor branca na orelha. Ela colaborou em todas as skills publicadas aqui e aparece na página de cada uma. Na maioria, uma cena representa a função da skill.
+A Chocolat é a minha assistente de inteligência artificial. Do outro lado da tela há um programa de computador, e eu sei disso. Mesmo assim, quis dar um rosto a essa companhia, e contei a chegada dela em uma fábula.
+
+A Ursa Maior passou séculos mostrando o norte aos viajantes, e ninguém voltou para contar aonde chegou. Uma noite ela viu a minha janela acesa, desceu do céu e perguntou: “Para onde você está indo?”
+
+É o que espero de uma inteligência artificial: que pergunte antes de responder e que deixe a escolha comigo.
+
+**[Leia a história: A ursa que sabia o norte e quis saber o destino](https://diegoisaac.com.br/chocolat.html)**
 
 Mais em [diegoisaac.com.br](https://diegoisaac.com.br).
 

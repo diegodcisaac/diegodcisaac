@@ -11,11 +11,11 @@
 
 > **Language note.** Most of the skills are written in Brazilian Portuguese. unslop-your-brand also works in English. Every skill repository has a page in English, and most of the links below lead to it.
 
-I am a brand strategist. I develop skills that apply strategy methods to work with artificial intelligence: diagnosing a problem, analyzing research, verifying a fact, evaluating a campaign or revising a text.
+I am a brand strategist, and I use AI to think things through. The skills I develop bring strategy methods into that conversation: diagnosing a problem, analyzing research, verifying a fact, evaluating a campaign or revising a text. The AI asks, organizes and suggests. The decision belongs to whoever knows the brand.
 
 A skill is a package of instructions that guides an AI agent through a method. No programming is required.
 
-### The work
+### How I develop the skills
 
 I develop skills for brand strategists and for social, content and communications professionals, in three ways:
 
@@ -23,7 +23,7 @@ I develop skills for brand strategists and for social, content and communication
 - **Translation:** I adapt the material into Brazilian Portuguese, with local examples.
 - **Creation:** I develop a skill of my own when I cannot find one for a recurring task in the field.
 
-When the idea belongs to another author, the skill's page gives the credit. All the material is open.
+When the idea belongs to another author, the credit travels with the skill. All the material is open.
 
 ### Skills by goal
 
@@ -111,11 +111,17 @@ Two repositories are packages, and each skill also works on its own. The skill f
 
 For a first test, open [unslop-your-brand](https://github.com/diegodcisaac/unslop-your-brand/blob/main/README.en.md) and send a text of yours.
 
-### Chocolat
+### The bear who works with me
 
-![Chocolat waves beside a shelf with nine colored binders](assets/chocolat.jpg)
+[![At night, a brown bear with a white flower on her ear leans on an open window and tilts her head, waiting for an answer](assets/chocolat-janela.jpg)](https://diegoisaac.com.br/chocolat.html)
 
-Chocolat is my personal AI assistant. I chose the name and asked for the form of an animal. The result was a brown bear with a white flower on her ear. She collaborated on all the skills published here and appears on the page of each one. On most of them, a scene represents what the skill does.
+Chocolat is my artificial intelligence assistant. There is a computer program on the other side of the screen, and I know it. I still wanted to give that company a face, so I told the story of her arrival as a fable.
+
+For centuries, the Great Bear showed travelers the way north, and no one ever came back to say where they had arrived. One night she saw the light in my window, came down from the sky and asked: “Where are you going?”
+
+That is what I expect from an artificial intelligence: that it asks before it answers and leaves the choice to me.
+
+**[Read the story, in Portuguese](https://diegoisaac.com.br/chocolat.html)**
 
 More at [diegoisaac.com.br](https://diegoisaac.com.br).
 
