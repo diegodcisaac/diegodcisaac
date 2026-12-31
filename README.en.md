@@ -98,15 +98,21 @@ When the idea belongs to another author, the credit travels with the skill. All 
       <sub><b><a href="https://github.com/diegodcisaac/onoma/blob/main/README.en.md">Create a name</a></b></sub>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/por-que-caiu/blob/main/README.en.md"><img src="assets/skills/por-que-caiu.jpg" alt="Find out why a result dropped"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/por-que-caiu/blob/main/README.en.md">Find out why a result dropped</a></b></sub>
+    </td>
+  </tr>
 </table>
 
 The five most recent:
 
+- **[Por que caiu](https://github.com/diegodcisaac/por-que-caiu/blob/main/README.en.md):** investigates why a marketing number got worse and proposes a test to confirm the cause.
 - **[Ónoma](https://github.com/diegodcisaac/onoma/blob/main/README.en.md):** creates names with a table of agents from different trades.
 - **[Antes de publicar](https://github.com/diegodcisaac/antes-de-publicar/blob/main/README.en.md):** identifies what blocks the publication of a campaign and delivers the corrected copy.
 - **[Kanon](https://github.com/diegodcisaac/kanon/blob/main/README.en.md):** consolidates the brand's decisions in a file that the AI reads, with the source of each rule.
 - **[Básanos](https://github.com/diegodcisaac/basanos/blob/main/README.en.md):** assesses whether a statistic holds up before you use it.
-- **[Sýmbolon](https://github.com/diegodcisaac/symbolon/blob/main/README.en.md):** compares the brand's positioning with what it publishes.
 
 Two repositories are packages, and each skill also works on its own. The skill files are in Portuguese:
 

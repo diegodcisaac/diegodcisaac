@@ -96,15 +96,21 @@ Quando a ideia tem outro autor, o crédito acompanha a skill. Todo o material é
       <sub><b><a href="https://github.com/diegodcisaac/onoma">Criar um nome</a></b></sub>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/por-que-caiu"><img src="assets/skills/por-que-caiu.jpg" alt="Descobrir por que um resultado caiu"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/por-que-caiu">Descobrir por que um resultado caiu</a></b></sub>
+    </td>
+  </tr>
 </table>
 
 As cinco mais recentes:
 
+- **[Por que caiu](https://github.com/diegodcisaac/por-que-caiu):** investiga por que um número de marketing piorou e propõe um teste para confirmar a causa.
 - **[Ónoma](https://github.com/diegodcisaac/onoma):** cria nomes com uma mesa de agentes de profissões diferentes.
 - **[Antes de publicar](https://github.com/diegodcisaac/antes-de-publicar):** identifica o que impede a publicação de uma campanha e entrega o texto corrigido.
 - **[Kanon](https://github.com/diegodcisaac/kanon):** consolida as decisões da marca em um arquivo que a IA lê, com a fonte de cada regra.
 - **[Básanos](https://github.com/diegodcisaac/basanos):** avalia se uma estatística se sustenta antes do uso.
-- **[Sýmbolon](https://github.com/diegodcisaac/symbolon):** compara o posicionamento da marca com o que ela publica.
 
 Dois repositórios são pacotes, e cada skill também funciona de forma independente:
 
