@@ -93,16 +93,20 @@ When the idea belongs to another author, the credit travels with the skill. All 
       <a href="https://github.com/diegodcisaac/antes-de-publicar/blob/main/README.en.md"><img src="assets/skills/antes-de-publicar.jpg" alt="Review a campaign before publishing"></a><br>
       <sub><b><a href="https://github.com/diegodcisaac/antes-de-publicar/blob/main/README.en.md">Review a campaign before publishing</a></b></sub>
     </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/onoma/blob/main/README.en.md"><img src="assets/skills/onoma.jpg" alt="Create a name"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/onoma/blob/main/README.en.md">Create a name</a></b></sub>
+    </td>
   </tr>
 </table>
 
 The five most recent:
 
+- **[Ónoma](https://github.com/diegodcisaac/onoma/blob/main/README.en.md):** creates names with a table of agents from different trades.
 - **[Antes de publicar](https://github.com/diegodcisaac/antes-de-publicar/blob/main/README.en.md):** identifies what blocks the publication of a campaign and delivers the corrected copy.
 - **[Kanon](https://github.com/diegodcisaac/kanon/blob/main/README.en.md):** consolidates the brand's decisions in a file that the AI reads, with the source of each rule.
 - **[Básanos](https://github.com/diegodcisaac/basanos/blob/main/README.en.md):** assesses whether a statistic holds up before you use it.
 - **[Sýmbolon](https://github.com/diegodcisaac/symbolon/blob/main/README.en.md):** compares the brand's positioning with what it publishes.
-- **[Vocabulário da Marca](https://github.com/diegodcisaac/vocabulario-da-marca/blob/main/README.en.md):** defines a single name for each of the brand's products or services.
 
 Two repositories are packages, and each skill also works on its own. The skill files are in Portuguese:
 

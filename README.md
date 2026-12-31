@@ -91,16 +91,20 @@ Quando a ideia tem outro autor, o crédito acompanha a skill. Todo o material é
       <a href="https://github.com/diegodcisaac/antes-de-publicar"><img src="assets/skills/antes-de-publicar.jpg" alt="Revisar uma campanha antes de publicar"></a><br>
       <sub><b><a href="https://github.com/diegodcisaac/antes-de-publicar">Revisar uma campanha antes de publicar</a></b></sub>
     </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/diegodcisaac/onoma"><img src="assets/skills/onoma.jpg" alt="Criar um nome"></a><br>
+      <sub><b><a href="https://github.com/diegodcisaac/onoma">Criar um nome</a></b></sub>
+    </td>
   </tr>
 </table>
 
 As cinco mais recentes:
 
+- **[Ónoma](https://github.com/diegodcisaac/onoma):** cria nomes com uma mesa de agentes de profissões diferentes.
 - **[Antes de publicar](https://github.com/diegodcisaac/antes-de-publicar):** identifica o que impede a publicação de uma campanha e entrega o texto corrigido.
 - **[Kanon](https://github.com/diegodcisaac/kanon):** consolida as decisões da marca em um arquivo que a IA lê, com a fonte de cada regra.
 - **[Básanos](https://github.com/diegodcisaac/basanos):** avalia se uma estatística se sustenta antes do uso.
 - **[Sýmbolon](https://github.com/diegodcisaac/symbolon):** compara o posicionamento da marca com o que ela publica.
-- **[Vocabulário da Marca](https://github.com/diegodcisaac/vocabulario-da-marca):** define um nome único para cada produto ou serviço da marca.
 
 Dois repositórios são pacotes, e cada skill também funciona de forma independente:
 
